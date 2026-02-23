@@ -1,0 +1,10 @@
+adjective1 = input("Enter an adjective (description): ")
+noun1 = input("Enter a noun (person, place, thing): ")
+adjective2 = input("Enter an adjective (description): ")
+verb1 = input("Enter a verb (action): ")
+adjective3 = input("Enter an adjective (feeling): ")
+
+print(f"\nToday I traveled to a {adjective1} planet.")
+print(f"Outside the spaceship, I saw a {noun1}.")
+print(f"The {noun1} looked very {adjective2} while it started to {verb1}.")
+print(f"I felt very {adjective3}!")
